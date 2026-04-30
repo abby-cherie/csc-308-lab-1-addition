@@ -8,5 +8,5 @@
 #####  expect(myFunctions.containsNumbers(" ")).toBe(false);
 ##### });
 
-### 5. Submission Description!
+### 2. Submission Description!
 #### The submission includes two files: 'sample-functions.js' and 'sample-functions.test.js'. The file named 'sample-functions.js' contains the implementation of the 'div()' and 'cantainsNumbers()' functions, along with their respective export statements. While the file named 'sample-functions.test.js' contains all the Jest unit tests for both of the functions on this assignment. In order to test the file, once you're in the project, you need to execute the command 'npm test'. Following the lab description and instructions, this project only required Jest as a dependency.
